@@ -1,5 +1,1 @@
-// URL of the Apps Script web app (ends in /exec). Filled in after the backend is deployed.
-window.FB_CONFIG = {
-  api: "",
-  currencySymbol: "$"
-};
+window.FB_CONFIG = { api: "https://script.google.com/macros/s/AKfycbwEFlcEcuUx0UKdxRxyia1VPLvPEoOeFRj7tlPHzTzXxasmnEMG7N-trhZmWMFHZmeq/exec", currencySymbol: "$" };
